@@ -1,0 +1,26 @@
+@import './styles/tokens.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-obsidian text-slate-50 antialiased;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: var(--blk-pink);
+    color: var(--blk-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--blk-sky);
+    outline-offset: 3px;
+  }
+
+  * {
+    scrollbar-color: var(--bg-glass-elevated) transparent;
+    caret-color: var(--aws-orange);
+  }
+}

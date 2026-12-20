@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "nextYear": 2027,
+  "communityName": "AWS User Group Cochabamba",
+  "shortName": "AWS UG Cocha",
+  "city": "Cochabamba",
+  "regionTag": "BO-COCHA-1",
+  "arnNamespace": "ug-cocha",
+  "meetupUrl": "https://www.meetup.com/aws-user-group-cochabamba/",
+  "currencySymbol": "Bs.",
+  "savedPerEventBs": { "min": 70, "max": 130 },
+  "savedBigEventBs": { "min": 180, "max": 280 },
+  "hoursPerEvent": 2.5,
+  "totalCommunityEvents": 10,
+  "signatureEventName": "AWS Student Community Day Cochabamba",
+  "ttlDays": 45,
+  "utcResetLocalTimeLabel": "20:00 (hora Bolivia)"
+}

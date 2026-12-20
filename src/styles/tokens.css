@@ -1,0 +1,92 @@
+:root {
+  /* === Superficies Base (tinta azul-violeta de re:Invent 2026, plana) === */
+  --bg-obsidian: #0C0D24;
+  --bg-squid-ink: #171A3A;
+  --bg-console-panel: rgba(23, 26, 58, 0.62);
+  --bg-glass-elevated: rgba(30, 34, 72, 0.72);
+
+  /* === Bloques re:Invent 2026: color plano + una forma negra === */
+  --blk-orange: #FF9900;
+  --blk-pink: #FF6EB4;
+  --blk-blue: #4763FF;
+  --blk-sky: #6CCBFF;
+  --blk-lime: #C8F031;
+  --blk-purple: #9B6BFF;
+  --blk-red: #FF5638;
+  --blk-tan: #EBCDA5;
+  --blk-ink: #0A0A14;
+
+  /* === Acentos Semánticos AWS === */
+  --aws-orange: #FF9900;
+  --aws-orange-soft: rgba(255, 153, 0, 0.16);
+  --status-ok: #22C55E;
+  --status-alert: #EF4444;
+  --status-glacier: #38BDF8;
+  --status-amber: #F59E0B;
+
+  /* === Tipografía === */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  /* === Bordes Liquid Glass (Refracción direccional) === */
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --glass-highlight-top: rgba(255, 255, 255, 0.20);
+  --glass-shadow-inner: inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+                        inset 0 -1px 0 0 rgba(0, 0, 0, 0.35);
+
+  /* === Tipografía Fluida (360px -> 440px stage) === */
+  --text-hero: clamp(2rem, 8.5vw, 3.1rem);
+  --text-metric-xl: clamp(3.25rem, 15vw, 5.25rem);
+  --text-slide-title: clamp(1.5rem, 6.2vw, 2.25rem);
+  --text-body: clamp(0.875rem, 3.6vw, 1rem);
+  --text-mono-xs: clamp(0.6875rem, 2.8vw, 0.75rem);
+
+  /* === Safe Areas Mobile === */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* === Acento dinámico del slide actual === */
+  --slide-accent: #FF9900;
+}
+
+/* Malla micro-técnica de fondo */
+.console-dot-grid {
+  background-color: var(--bg-obsidian);
+  background-image: radial-gradient(rgba(248, 250, 252, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Receta reutilizable Liquid Glass */
+.liquid-glass {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(23, 26, 58, 0.58) 45%,
+    rgba(12, 13, 36, 0.78) 100%
+  );
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow-inner), 0 18px 40px -18px rgba(0, 0, 0, 0.75);
+}
+
+/* Overlay táctil de grano cinematográfico (0 impacto en clicks) */
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Barra de progreso CSS pura para Stories (0 re-renders en React) */
+@keyframes story-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

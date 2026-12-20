@@ -1,0 +1,29 @@
+// amplify.jsonc
+{
+  "name": "aws-wrapped-cocha-2026",
+  "deploy": {
+    "install": "pnpm install --frozen-lockfile",
+    "build": "pnpm run build",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "backend": {
+    "auth": {
+      "appName": "AWS Wrapped Cocha 2026",
+      "emailAndPassword": {
+        "enabled": false
+      },
+      "plugins": {
+        "emailOtp": {
+          "enabled": true,
+          "otpLength": 6,
+          "disableSignUp": false
+        }
+      }
+    }
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

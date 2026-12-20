@@ -1,0 +1,54 @@
+# === PRIVACIDAD ESTRICTA (JAMÁS SUBIR A GITHUB) ===
+data_private/
+raw_memes/
+*.csv
+!examples/**/*.sample.csv
+.secrets/
+amplify.local.json
+.env
+.env.*
+!*.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.venv/
+
+# Volcado generado del repo (duplica el código y los docs)
+repomix-output.xml
+
+/amplify.local.json
+
+# Capturas y snapshots de playwright-cli (pueden contener datos de la página)
+.playwright-cli/
+
+# Artefactos locales
+_shots/
+.kiro/
+*.zip
+220031
+
+__pycache__/
+*.pyc
